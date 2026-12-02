@@ -8,31 +8,34 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="page-dashboard">
+  <svg class="icon-sprite" aria-hidden="true"><defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol><symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h3l2-7 4 14 3-10 2 3h4"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h6a3 3 0 0 1 3 3v13a3 3 0 0 0-3-3H4zM20 4h-4a3 3 0 0 0-3 3v13a3 3 0 0 1 3-3h4z"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2"/></symbol><symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6 1.7 1.7 0 0 0 10 3V2.8h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1z"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.5A9 9 0 0 1 8.5 4 8 8 0 1 0 20 15.5z"/></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h.01M11 9h.01M15 9h.01M18 9h.01M7 13h.01M11 13h.01M15 13h3M8 16h8"/></symbol><symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V4a1 1 0 0 1 1-1h3M17 3h3a1 1 0 0 1 1 1v3M21 17v3a1 1 0 0 1-1 1h-3M7 21H4a1 1 0 0 1-1-1v-3M8 12h8M12 8v8"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5zM3 12l9 5 9-5M3 17l9 5 9-5"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></symbol><symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </defs></svg>
   <header class="topbar">
     <a class="brand" href="#visualizer" aria-label="8085 Timing Lab home"><span class="chip">85</span><span>8085 Timing Lab</span></a>
-    <nav aria-label="Primary"><a class="nav-dashboard" aria-current="page" href="index.html">Dashboard</a><a class="nav-visualizer" href="visualizer.html">Visualizer</a><a class="nav-instructions" href="instructions.html">Instructions</a><a class="nav-references" href="references.html">References</a><a class="nav-settings" href="settings.html">Settings</a></nav>
-    <button id="themeBtn" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    <nav aria-label="Primary"><a class="nav-dashboard" aria-current="page" href="index.html"><svg><use href="#i-home"/></svg><span>Dashboard</span></a><a class="nav-visualizer" href="visualizer.html"><svg><use href="#i-wave"/></svg><span>Visualizer</span></a><a class="nav-instructions" href="instructions.html"><svg><use href="#i-book"/></svg><span>Instructions</span></a><a class="nav-references" href="references.html"><svg><use href="#i-link"/></svg><span>References</span></a><a class="nav-settings" href="settings.html"><svg><use href="#i-settings"/></svg><span>Settings</span></a></nav>
+    <button id="themeBtn" class="icon-btn" title="Toggle theme" aria-label="Toggle theme"><svg><use href="#i-moon"/></svg></button>
   </header>
 
   <main>
     <section class="hero" id="visualizer">
       <div class="eyebrow"><span></span> SIGNAL-ACCURATE LEARNING WORKBENCH</div>
       <div class="hero-grid">
-        <div><h1>See every clock.<br><em>Understand every transfer.</em></h1><p>Enter an Intel 8085 instruction and move through its execution one T-state at a time.</p><div class="hero-actions"><a href="visualizer.html" class="primary-link">Open visualizer</a><a href="instructions.html" class="secondary-link">Browse instructions</a></div></div>
+        <div><h1>See every clock.<br><em>Understand every transfer.</em></h1><p>Enter an Intel 8085 instruction and move through its execution one T-state at a time.</p><div class="hero-actions"><a href="visualizer.html" class="primary-link">Open visualizer <svg><use href="#i-arrow"/></svg></a><a href="instructions.html" class="secondary-link"><svg><use href="#i-book"/></svg> Browse instructions</a></div></div>
         <div class="stats"><div><strong id="formCount">—</strong><span>valid forms</span></div><div><strong>6</strong><span>cycle types</span></div><div><strong>8</strong><span>live signals</span></div></div>
       </div>
     </section>
 
     <section class="workspace" id="workbench">
       <aside class="input-panel card">
-        <div class="section-title"><span class="section-icon">⌨</span><div><h2>Instruction input</h2><p>One instruction per line</p></div></div>
+        <div class="section-title"><span class="section-icon"><svg><use href="#i-keyboard"/></svg></span><div><h2>Instruction input</h2><p>One instruction per line</p></div></div>
         <label for="instructionInput">8085 assembly</label>
         <div class="editor-shell"><textarea id="instructionInput" spellcheck="false" rows="6" aria-describedby="inputHelp">MVI A, 45H</textarea><div class="editor-meta"><span id="inputHelp">8085 assembly</span><button id="clearBtn" type="button">Clear</button></div></div>
         <div class="examples" aria-label="Examples">
           <button data-code="MOV A,M">MOV A,M</button><button data-code="LDA 2050H">LDA 2050H</button><button data-code="CALL 2050H">CALL 2050H</button><button data-code="OUT 80H">OUT 80H</button>
         </div>
         <div id="errorBox" class="error" role="alert" hidden></div>
-        <button id="generateBtn" class="primary">Generate timing diagram</button>
+        <button id="generateBtn" class="primary"><svg><use href="#i-wave"/></svg><span>Generate timing diagram</span><svg><use href="#i-arrow"/></svg></button>
         <div class="option-row"><label for="pcInput">Start address</label><input id="pcInput" value="A000H" inputmode="text" /></div>
         <div class="option-row" id="conditionRow"><label for="conditionSelect">Condition path</label><select id="conditionSelect"><option value="true">True / taken</option><option value="false">False / not taken</option></select></div>
       </aside>
@@ -44,31 +47,31 @@
         </section>
 
         <section class="diagram-card card">
-          <div class="diagram-head"><div><span class="label">INTERACTIVE WAVEFORM</span><h2>Bus & control timing</h2><p>Click any T-state to inspect its bus and control values.</p></div><div class="tools"><button id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button><span id="zoomLabel">100%</span><button id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button><button id="fitBtn" title="Fit diagram">Fit</button></div></div>
-          <div class="transport"><button id="resetBtn" aria-label="Reset">↺</button><button id="playBtn" class="play" aria-label="Play">▶</button><button id="backBtn" aria-label="Previous T-state">◀ Back</button><button id="nextBtn" aria-label="Next T-state">Next ▶</button><label>Speed <select id="speedSelect"><option value="1200">0.5×</option><option value="700" selected>1×</option><option value="350">2×</option></select></label><span id="stepLabel">T1</span></div>
+          <div class="diagram-head"><div><span class="label">INTERACTIVE WAVEFORM</span><h2>Bus & control timing</h2><p>Click any T-state to inspect its bus and control values.</p></div><div class="tools"><button id="zoomOut" title="Zoom out" aria-label="Zoom out"><svg><use href="#i-minus"/></svg></button><span id="zoomLabel">100%</span><button id="zoomIn" title="Zoom in" aria-label="Zoom in"><svg><use href="#i-plus"/></svg></button><button id="fitBtn" title="Fit diagram"><svg><use href="#i-fit"/></svg><span>Fit</span></button></div></div>
+          <div class="transport"><button id="resetBtn" aria-label="Reset"><svg><use href="#i-reset"/></svg></button><button id="playBtn" class="play" aria-label="Play"><svg><use href="#i-play"/></svg></button><button id="backBtn" aria-label="Previous T-state"><svg><use href="#i-left"/></svg><span>Back</span></button><button id="nextBtn" aria-label="Next T-state"><span>Next</span><svg><use href="#i-right"/></svg></button><label>Speed <select id="speedSelect"><option value="1200">0.5×</option><option value="700" selected>1×</option><option value="350">2×</option></select></label><span id="stepLabel">T1</span></div>
           <div id="diagramScroll" class="diagram-scroll"><svg id="timingSvg" role="img" aria-label="8085 timing diagram"></svg></div>
           <div class="legend"><span><i class="dot address"></i>Address</span><span><i class="dot data"></i>Data</span><span><i class="dot control"></i>Control</span><span><i class="dot active"></i>Selected T-state</span></div>
         </section>
 
         <section class="inspector-grid">
-          <div class="card inspector"><div class="section-title"><span class="section-icon">T</span><div><h2>State inspector</h2><p>Selected signal values</p></div></div><div id="stateInspector"></div></div>
-          <div class="card inspector"><div class="section-title"><span class="section-icon">M</span><div><h2>Machine cycles</h2><p>Choose a cycle to focus it</p></div></div><div id="cycleList" class="cycle-list"></div></div>
+          <div class="card inspector"><div class="section-title"><span class="section-icon"><svg><use href="#i-scan"/></svg></span><div><h2>State inspector</h2><p>Selected signal values</p></div></div><div id="stateInspector"></div></div>
+          <div class="card inspector"><div class="section-title"><span class="section-icon"><svg><use href="#i-layers"/></svg></span><div><h2>Machine cycles</h2><p>Choose a cycle to focus it</p></div></div><div id="cycleList" class="cycle-list"></div></div>
         </section>
 
-        <section class="card explanation"><div class="section-title"><span class="section-icon">i</span><div><h2>Execution explanation</h2><p>Follow the instruction through each machine cycle</p></div></div><div id="explanationList" class="explanation-list"></div></section>
+        <section class="card explanation"><div class="section-title"><span class="section-icon"><svg><use href="#i-info"/></svg></span><div><h2>Execution explanation</h2><p>Follow the instruction through each machine cycle</p></div></div><div id="explanationList" class="explanation-list"></div></section>
       </div>
     </section>
 
     <section id="explorer" class="explorer section-block">
       <div class="section-heading"><span class="eyebrow"><span></span> INSTRUCTION EXPLORER</span><h2>The complete documented instruction vocabulary</h2><p>Search mnemonics, categories, operands, timing, and flags.</p></div>
-      <div class="explorer-controls"><input id="searchInput" type="search" placeholder="Search mnemonic or description…" /><select id="categoryFilter"><option value="all">All categories</option></select></div>
+      <div class="explorer-controls"><label class="search-field" for="searchInput"><svg><use href="#i-search"/></svg><input id="searchInput" type="search" placeholder="Search mnemonic or description…" /></label><select id="categoryFilter"><option value="all">All categories</option></select></div>
       <div id="selectionTray" class="selection-tray" hidden><div><strong><span id="selectionCount">0</span> selected</strong><div id="selectedChips" class="selected-chips"></div></div><div class="selection-actions"><button id="clearSelectionBtn" type="button">Clear selection</button><button id="visualizeSelectedBtn" class="tray-primary" type="button">Visualize selected</button></div></div>
       <div id="instructionGrid" class="instruction-grid"></div>
     </section>
 
     <div id="instructionDetailDrawer" class="detail-overlay" hidden>
       <aside class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="detailMnemonic">
-        <header class="detail-head"><div><span id="detailCategory" class="detail-category"></span><h2 id="detailMnemonic"></h2><p id="detailSummary"></p></div><button id="closeDetailBtn" class="detail-close" type="button" aria-label="Close instruction details">×</button></header>
+        <header class="detail-head"><div><span id="detailCategory" class="detail-category"></span><h2 id="detailMnemonic"></h2><p id="detailSummary"></p></div><button id="closeDetailBtn" class="detail-close" type="button" aria-label="Close instruction details"><svg><use href="#i-x"/></svg></button></header>
         <div id="detailContent" class="detail-content"></div>
         <footer class="detail-actions"><button id="detailSelectBtn" type="button">Select instruction</button><button id="detailVisualizeBtn" class="primary" type="button">Visualize this instruction</button></footer>
       </aside>
