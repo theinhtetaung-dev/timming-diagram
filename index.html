@@ -66,6 +66,14 @@
       <div id="instructionGrid" class="instruction-grid"></div>
     </section>
 
+    <div id="instructionDetailDrawer" class="detail-overlay" hidden>
+      <aside class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="detailMnemonic">
+        <header class="detail-head"><div><span id="detailCategory" class="detail-category"></span><h2 id="detailMnemonic"></h2><p id="detailSummary"></p></div><button id="closeDetailBtn" class="detail-close" type="button" aria-label="Close instruction details">×</button></header>
+        <div id="detailContent" class="detail-content"></div>
+        <footer class="detail-actions"><button id="detailSelectBtn" type="button">Select instruction</button><button id="detailVisualizeBtn" class="primary" type="button">Visualize this instruction</button></footer>
+      </aside>
+    </div>
+
     <section id="references" class="references section-block">
       <div class="section-heading"><span class="eyebrow"><span></span> TRACEABLE REFERENCES</span><h2>What the timing model is based on</h2></div>
       <div class="reference-grid"><article><span>PRIMARY TEXT</span><h3>R. S. Gaonkar — 8085 course material</h3><p>Workspace PDF pages 98–113: signal set and worked timing diagrams for MOV, MVI, LXI and memory-register forms.</p></article><article><span>CROSS-CHECK</span><h3>Rohini College — Timing Diagram</h3><p>Pages 1–5: opcode fetch, memory read/write and I/O read cycles, including status-line encodings and cited Gaonkar pages 65–68.</p></article><article><span>MODEL STATUS</span><h3>Verified cycle primitives</h3><p>Bus and control transitions are generated from cycle primitives. Internal-only states are deliberately marked passive rather than assigned invented transfers.</p></article></div>
