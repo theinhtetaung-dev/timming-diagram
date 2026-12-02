@@ -18,12 +18,32 @@
   </header>
 
   <main>
-    <section class="hero" id="visualizer">
-      <div class="eyebrow"><span></span> SIGNAL-ACCURATE LEARNING WORKBENCH</div>
-      <div class="hero-grid">
-        <div><h1>See every clock.<br><em>Understand every transfer.</em></h1><p>Enter an Intel 8085 instruction and move through its execution one T-state at a time.</p><div class="hero-actions"><a href="visualizer.html" class="primary-link">Open visualizer <svg><use href="#i-arrow"/></svg></a><a href="instructions.html" class="secondary-link"><svg><use href="#i-book"/></svg> Browse instructions</a></div></div>
-        <div class="stats"><div><strong id="formCount">—</strong><span>valid forms</span></div><div><strong>6</strong><span>cycle types</span></div><div><strong>8</strong><span>live signals</span></div></div>
+    <section class="hero dashboard-hero" id="visualizer">
+      <div class="hero-ambient hero-ambient-one"></div><div class="hero-ambient hero-ambient-two"></div>
+      <div class="dashboard-shell">
+        <div class="dashboard-copy">
+          <div class="hero-badge"><span class="status-pulse"></span> Interactive 8085 signal laboratory</div>
+          <h1>Watch instructions<br><em>come alive.</em></h1>
+          <p>Explore every machine cycle, follow each bus transfer, and understand the Intel 8085 one T-state at a time.</p>
+          <div class="hero-actions"><a href="visualizer.html" class="primary-link">Launch visualizer <svg><use href="#i-arrow"/></svg></a><a href="instructions.html" class="secondary-link"><svg><use href="#i-book"/></svg> Explore instructions</a></div>
+          <div class="hero-proof"><span><b id="formCount">—</b> valid forms</span><i></i><span><b>6</b> cycle types</span><i></i><span><b>8</b> live signals</span></div>
+        </div>
+        <div class="wave-stage" aria-label="Animated 8085 signal preview">
+          <div class="wave-stage-head"><div><span class="stage-dot"></span><strong>Live signal preview</strong></div><span class="stage-status">RUNNING</span></div>
+          <div class="wave-labels"><span>CLK</span><span>ALE</span><span>RD</span><span>DATA</span></div>
+          <svg class="hero-wave" viewBox="0 0 720 340" role="img" aria-label="Moving clock and control waveforms">
+            <g class="wave-grid"><path d="M0 68H720M0 136H720M0 204H720M0 272H720"/><path d="M90 0V340M180 0V340M270 0V340M360 0V340M450 0V340M540 0V340M630 0V340"/></g>
+            <path class="signal signal-clock" d="M0 45H42L58 83H108L124 45H174L190 83H240L256 45H306L322 83H372L388 45H438L454 83H504L520 45H570L586 83H636L652 45H720"/>
+            <path class="signal signal-ale" d="M0 162H36L54 124H110L128 162H280L298 124H354L372 162H528L546 124H602L620 162H720"/>
+            <path class="signal signal-read" d="M0 185H125L145 231H255L275 185H395L415 231H525L545 185H720"/>
+            <path class="signal signal-data" d="M0 292H70L90 252H205L225 292H290L310 252H425L445 292H510L530 252H645L665 292H720"/>
+            <rect class="scan-beam" x="0" y="0" width="3" height="340" rx="2"/>
+          </svg>
+          <div class="signal-card signal-card-a"><span>A15–A8</span><strong>A0H</strong></div><div class="signal-card signal-card-b"><span>Opcode</span><strong>3EH</strong></div>
+          <div class="wave-footer"><span><i class="live-indicator"></i> T-state stream active</span><code>MVI A, 45H</code></div>
+        </div>
       </div>
+      <div class="scroll-cue"><span>Scroll to explore</span><i></i></div>
     </section>
 
     <section class="workspace" id="workbench">
