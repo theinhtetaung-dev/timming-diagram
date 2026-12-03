@@ -576,3 +576,21 @@ body{font-family:var(--hand);background-color:var(--bg);background-image:linear-
     min-width: 0;
   }
 }
+
+/* Mobile primary navigation always belongs to the bottom app bar. */
+@media (max-width: 900px) {
+  header.topbar > nav {
+    position: fixed;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    margin: 0;
+    transform: none;
+  }
+
+  body {
+    padding-bottom: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom));
+  }
+}
