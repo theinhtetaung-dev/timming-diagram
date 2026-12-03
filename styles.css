@@ -492,3 +492,87 @@ body{font-family:var(--hand);background-color:var(--bg);background-image:linear-
   font-weight: 800;
   text-decoration: none;
 }
+
+/* Keep the mobile visualizer page fixed-width; only the waveform pans. */
+@media (max-width: 900px) {
+  .page-visualizer .workspace,
+  .page-visualizer .input-panel,
+  .page-visualizer .main-panel,
+  .page-visualizer .summary,
+  .page-visualizer .diagram-card,
+  .page-visualizer .inspector-grid,
+  .page-visualizer .inspector,
+  .page-visualizer .explanation {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .page-visualizer .examples {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .page-visualizer .examples button {
+    flex: 0 1 auto;
+  }
+
+  .page-visualizer .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: visible;
+    scroll-snap-type: none;
+  }
+
+  .page-visualizer .metrics div {
+    min-width: 0;
+  }
+
+  .page-visualizer .diagram-card {
+    overflow: hidden;
+  }
+
+  .page-visualizer .transport {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    overflow: visible;
+  }
+
+  .page-visualizer .transport button,
+  .page-visualizer .transport .play,
+  .page-visualizer .transport > span {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .page-visualizer .legend {
+    flex-wrap: wrap;
+    overflow: visible;
+    white-space: normal;
+  }
+
+  .page-visualizer .state-table strong,
+  .page-visualizer .cycle-item,
+  .page-visualizer .explanation-list {
+    overflow-wrap: anywhere;
+  }
+
+  .page-visualizer .diagram-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+}
+
+@media (max-width: 380px) {
+  .page-visualizer .diagram-head {
+    padding-inline: 14px;
+  }
+
+  .page-visualizer .tools {
+    gap: 2px;
+  }
+
+  .page-visualizer .tools button {
+    min-width: 0;
+  }
+}
