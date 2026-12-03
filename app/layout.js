@@ -1,11 +1,25 @@
 import "../styles.css";
 
 export const metadata = {
+  applicationName: "8085 Timing Lab",
   title: {
     default: "8085 Timing Lab",
     template: "%s · 8085 Timing Lab",
   },
   description: "Interactive Intel 8085 instruction timing diagram visualizer",
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "8085 Timing Lab",
+  },
+  formatDetection: {
+    telephone: false,
+  },
+  icons: {
+    icon: "/icons/app-icon.svg",
+    apple: "/icons/app-icon-maskable.svg",
+  },
 };
 
 export const viewport = {

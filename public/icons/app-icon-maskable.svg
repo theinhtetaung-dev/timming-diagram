@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="8085 Timing Lab">
+  <rect width="512" height="512" fill="#18211d"/>
+  <circle cx="256" cy="256" r="180" fill="#f4f3ef"/>
+  <rect x="139" y="145" width="234" height="222" rx="39" fill="#18211d"/>
+  <path d="M116 190h48M116 234h48M116 278h48M116 322h48M348 190h48M348 234h48M348 278h48M348 322h48" stroke="#0f7b55" stroke-width="15" stroke-linecap="round"/>
+  <text x="256" y="278" fill="#f4f3ef" font-family="ui-monospace,monospace" font-size="96" font-weight="800" text-anchor="middle">85</text>
+  <path d="M178 314h33l13-27 24 54 23-70 21 43h42" fill="none" stroke="#d56c36" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

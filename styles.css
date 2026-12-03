@@ -432,3 +432,63 @@ body{font-family:var(--hand);background-color:var(--bg);background-image:linear-
   .hero-proof b { font-size: .92rem; }
   .section-heading h2 { font-size: 1.9rem; }
 }
+
+/* Offline PWA fallback */
+.offline-page {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: 24px;
+}
+
+.offline-card {
+  width: min(520px, 100%);
+  padding: clamp(28px, 7vw, 52px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--premium-shadow);
+  text-align: center;
+}
+
+.offline-chip {
+  display: grid;
+  width: 64px;
+  height: 56px;
+  margin: 0 auto 24px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--premium-soft);
+  font: 800 1rem ui-monospace, monospace;
+}
+
+.offline-kicker {
+  margin: 0;
+  color: var(--premium);
+  font: 800 .72rem ui-monospace, monospace;
+  letter-spacing: .12em;
+}
+
+.offline-card h1 {
+  margin: 12px 0;
+  font-size: clamp(2.5rem, 10vw, 4.5rem);
+}
+
+.offline-card > p:not(.offline-kicker) {
+  margin: 0 auto 26px;
+  color: var(--muted);
+}
+
+.offline-card a {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 22px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--surface);
+  font-weight: 800;
+  text-decoration: none;
+}
