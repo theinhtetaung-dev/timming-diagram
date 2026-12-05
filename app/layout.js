@@ -1,10 +1,10 @@
 import "../styles.css";
 import localFont from "next/font/local";
 
-const nyoetes = localFont({
-  src: "./fonts/Nyoetes.ttf",
+const shortStack = localFont({
+  src: "./fonts/ShortStack-Regular.ttf",
   display: "swap",
-  variable: "--font-nyoetes",
+  variable: "--font-short-stack",
 });
 
 export const metadata = {
@@ -41,7 +41,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={nyoetes.variable} suppressHydrationWarning>
+    <html lang="en" className={shortStack.variable} suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );
