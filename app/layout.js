@@ -1,4 +1,11 @@
 import "../styles.css";
+import localFont from "next/font/local";
+
+const nyoetes = localFont({
+  src: "./fonts/Nyoetes.ttf",
+  display: "swap",
+  variable: "--font-nyoetes",
+});
 
 export const metadata = {
   applicationName: "8085 Timing Lab",
@@ -34,7 +41,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={nyoetes.variable} suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );
